@@ -1,1 +1,1 @@
-Saab leidude kohta üleandmiswks täita blanketi
+Saab leidude kohta üleandmiseks täita blanketi
